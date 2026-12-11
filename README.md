@@ -71,8 +71,8 @@ flowchart TD
     D1 & D2 & H & R --> Out["Standard Result Dicts: {id, text, source, score}"]
 
     Out --> Eval["eval/run_eval.py + eval/metrics.py -> results/ + CI Gate"]
-    Out --> UI["app/streamlit_app.py + app/tabs.py (Search / Compare / Results)"]
-    UI -- "Optional API Key" --> Gen["src/generator.py: Gemini Flash (temperature=0)"]
+    Out --> UI["app/streamlit_app.py (Search / Compare / Results / My situation)"]
+    UI -- "Server-side .env Key" --> Gen["src/generator.py + src/situation.py: Gemini Flash (temp=0)"]
     Out --> MCP["mcp_server/server.py (stdio JSON-RPC) -> Claude Desktop"]
 ```
 
@@ -97,7 +97,7 @@ flowchart TD
    - `first_hit_rank()` and `chunk_has_evidence()` check normalized `evidence` substrings against retrieved chunks; `write_reports()` outputs `results/results.json`, `results/results.md`, and `results/failures_<method>.json`.
    - `check_gate()` exits with code `1` in local runs or `.github/workflows/eval.yml` CI if `rerank` Hit@5 falls below `MIN_HIT_RATE` (`0.73`) or `baseline.json - MAX_ALLOWED_DROP` (`0.04`).
 5. **Phase 5 — User & Agent Delivery (`app/` and `mcp_server/`)**
-   - **Streamlit UI (`app/streamlit_app.py` + `app/tabs.py`)**: Caches `build_pipeline(rebuild=False)` via `@st.cache_resource`, serves 3 tabs (*Search*, *Compare methods*, *Benchmark results*), and optionally passes retrieved chunks to `src/generator.py` (`gemini-3.6-flash`, `temperature=0.0`) for `[source]`-cited answers.
+   - **Streamlit UI (`app/streamlit_app.py` + `app/tabs.py` + `app/situation_tab.py`)**: Caches `build_pipeline(rebuild=False)` via `@st.cache_resource`, serves 4 tabs (*Search*, *Compare methods*, *Benchmark results*, *My situation*), keeps any `.env` `GEMINI_API_KEY` strictly on the server (never sent to the browser), and optionally calls `src/generator.py` / `src/situation.py` (`gemini-3.6-flash`, `temperature=0.0`).
    - **MCP Server (`mcp_server/server.py`)**: Lazy-loads `build_pipeline(rebuild=False)` on first search, keeps logs strictly on `stderr`, and serves `list_documents` and `search_documents` over `stdio` JSON-RPC to Claude Desktop or MCP Inspector.
 
 ### Repository Layout
@@ -109,10 +109,11 @@ flowchart TD
 - **`src/retrievers.py`**: Implements `dense_search`, `tokenize`, `build_bm25`, `bm25_search`, `rrf_merge`, and `hybrid_search`.
 - **`src/reranker.py`**: Lazy-loads `CrossEncoder` and re-scores top-20 hybrid candidates down to top `k`.
 - **`src/pipeline.py`**: Coordinates caching (`chroma_db/chunks_cache.json` with config fingerprint), indexing, `retrieve()`, and a `--rebuild` / `--query` CLI.
-- **`src/generator.py`**: Optional Gemini Flash prompt builder and answer generator with `[source]` citations.
+- **`src/generator.py`**: Shared Gemini Flash client (`call_gemini` with rate-limit/API error handling), grounded prompt builder, and `[source]`-cited answer generator.
+- **`src/situation.py`**: Implements the **My situation** pipeline—anonymized 3-query rewriting, multi-query `rerank` deduplication (top 8 chunks), and structured legal-information guidance with `[file, chunk N]` citations and statutory-date warnings.
 - **`scripts/prepare_docs.py`**: Extracts text from raw PDFs/TXT in `data/raw/`, repairs hyphenated line breaks, preserves paragraphs, and writes `data/docs/*.txt`.
 - **`eval/metrics.py`**, **`eval/report.py`**, **`eval/run_eval.py`**: Computes `Hit@1`, `Hit@5`, `MRR`, latency, writes `results/`, and enforces the CI quality gate.
-- **`app/streamlit_app.py`** & **`app/tabs.py`**: 3-tab Streamlit UI (*Search*, *Compare methods*, *Benchmark results*).
+- **`app/streamlit_app.py`**, **`app/tabs.py`**, **`app/situation_tab.py`**: 4-tab Streamlit UI (*Search*, *Compare methods*, *Benchmark results*, *My situation*) with server-side `.env` key handling.
 - **`mcp_server/server.py`**: MCP `stdio` server exposing `search_documents` and `list_documents` tools.
 - **`tests/`**: 26 `pytest` unit, integration, and answer-key validation tests (`test_chunkers.py`, `test_dense_search.py`, `test_retrievers.py`, `test_pipeline.py`, `test_metrics.py`, `test_questions.py`, `test_mcp_helpers.py`, `test_generator.py`).
 - **`.github/workflows/eval.yml`**: GitHub Actions workflow running `pytest -q` and `python -m eval.run_eval` on pushes and PRs.
@@ -244,12 +245,16 @@ npx @modelcontextprotocol/inspector python mcp_server/server.py
 
 ---
 
-## 8. Optional: Answer Generation with Citations
+## 8. Optional: Answer Generation & "My Situation" Mode
 
-`src/generator.py` adds optional grounded answer synthesis on top of retrieved chunks using the official `google-genai` SDK (`LLM_MODEL = "gemini-3.6-flash"` at `temperature = 0.0`).
-- Prompts instruct Gemini to answer **only** from the retrieved chunks, cite `[source_file]` after every fact, and reply `"I could not find this in the documents."` when the context lacks the answer.
-- In the Streamlit **Search** tab, enter a key in the sidebar password box (or set `GEMINI_API_KEY`) to enable the **Generate answer** checkbox; without a key, the checkbox stays disabled with a hint.
-- API keys are never logged or stored, and neither CI nor `eval/run_eval.py` ever calls an LLM.
+`src/generator.py` and `src/situation.py` add optional grounded answer synthesis on top of retrieved chunks using the official `google-genai` SDK (`LLM_MODEL = "gemini-3.6-flash"` at `temperature = 0.0`).
+- **Search tab ("Generate answer")**: Prompts instruct Gemini to answer **only** from the retrieved chunks, cite `[source_file]` after every fact, and reply `"I could not find this in the documents."` when the context lacks the answer.
+- **My situation tab (`src/situation.py` + `app/situation_tab.py`)**:
+  1. Shows a privacy warning above the input box telling users not to enter names, ID numbers, or sensitive details.
+  2. Gemini rewrites the plain-English description into **3 anonymized legal search queries** (treating user text strictly as data, stripping names/numbers).
+  3. Runs `rerank` retrieval across all 4 documents for each query, deduplicates by chunk ID, and keeps the top **8** chunks.
+  4. Generates a 5-part grounded answer (*What may apply*, *Sources cited* as `[file name, chunk number]`, *Facts that are missing*, *What the documents do not cover*, and a non-legal-advice *Note*), explicitly flagging that DPDP Act sections 3–17 start on **13 May 2027** (not yet in force) and **PRIA (2007)** is an older RTI analysis rather than current law, with exact supporting chunks shown below.
+- **API key security**: When `GEMINI_API_KEY` is configured in `.env` or the server environment, `app/streamlit_app.py` keeps it strictly on the Python backend and displays `"Gemini API: configured on server"` in the sidebar without ever sending the key to the browser frontend. Neither CI nor `eval/run_eval.py` ever calls an LLM, and user descriptions/answers are never saved or logged.
 
 ---
 

@@ -3,6 +3,7 @@
 
 from google import genai
 from google.genai import types
+from google.genai.errors import APIError
 
 from src.config import LLM_MODEL
 
@@ -23,19 +24,30 @@ def build_prompt(question, results):
     )
 
 
+def call_gemini(prompt, api_key):
+    """Send a prompt to LLM_MODEL at temperature 0 and surface clear API/rate-limit errors."""
+    if not api_key or not api_key.strip():
+        raise ValueError("Missing Gemini API key. Set GEMINI_API_KEY in .env or enter it in the sidebar.")
+
+    client = genai.Client(api_key=api_key.strip())
+    try:
+        response = client.models.generate_content(
+            model=LLM_MODEL,
+            contents=prompt,
+            # Temperature 0 keeps answers deterministic and grounded in the retrieved chunks.
+            config=types.GenerateContentConfig(temperature=0.0),
+        )
+    except APIError as exc:
+        if exc.code == 429:
+            raise RuntimeError("Gemini API rate limit reached (429). Please wait a moment and try again.") from exc
+        raise RuntimeError(f"Gemini API error ({exc.code}): {exc.message}") from exc
+    return (response.text or "").strip()
+
+
 def generate_answer(question, results, api_key):
     """Call the configured Gemini Flash model at temperature 0 to answer from retrieved chunks."""
     if not api_key or not api_key.strip():
         raise ValueError("Missing Gemini API key. Provide GEMINI_API_KEY to generate an answer.")
     if not results:
         return "I could not find this in the documents."
-
-    prompt = build_prompt(question, results)
-    client = genai.Client(api_key=api_key.strip())
-    response = client.models.generate_content(
-        model=LLM_MODEL,
-        contents=prompt,
-        # Temperature 0 keeps answers deterministic and grounded in the retrieved chunks.
-        config=types.GenerateContentConfig(temperature=0.0),
-    )
-    return (response.text or "").strip()
+    return call_gemini(build_prompt(question, results), api_key)

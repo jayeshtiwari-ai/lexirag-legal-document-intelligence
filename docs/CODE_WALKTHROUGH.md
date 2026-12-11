@@ -368,8 +368,8 @@ This walkthrough explains every source file in `src/`, `eval/`, `scripts/`, `app
 
 - **`app/streamlit_app.py`**
   - **`load_pipeline()`**: Cached with `@st.cache_resource(show_spinner=False)`; calls `build_pipeline(rebuild=False)` inside `st.spinner`, or shows an `st.error` naming setup commands and calls `st.stop()`.
-- **`_default_api_key()`**: Reads `GEMINI_API_KEY` from `os.environ` or git-ignored `.env` (using `PROJECT_ROOT`) without logging or storing it.
-  - **`render_sidebar(pipeline)`**: Shows `"RAG Lab"`, 4 method summaries using `CHUNK_SIZE`/`CANDIDATES`, document and chunk counts, and a password input prefilled from `_default_api_key()`.
+  - **`_default_api_key()`**: Reads `GEMINI_API_KEY` from `os.environ` or git-ignored `.env` (using `PROJECT_ROOT`) strictly on the server without logging or sending it to the browser.
+  - **`render_sidebar(pipeline)`**: Shows `"RAG Lab"`, 4 method summaries using `CHUNK_SIZE`/`CANDIDATES`, document and chunk counts, and either a `"configured on server"` badge (keeping `.env` hidden from the frontend) or an empty password input if no server key exists.
   - **`main()`**: Loads pipeline + sidebar key, creates `"Search"`, `"Compare methods"`, and `"Benchmark results"` tabs, and delegates rendering to `app/tabs.py`.
 - **`app/tabs.py`**
   - **`render_search_tab(pipeline, api_key="")`**: Renders method selector + score caption, query input, `k` slider (`1`–`10`), `"Generate answer"` checkbox (disabled with hint if no API key), optional `generate_answer()` output above results, and expandable ranked chunks.
