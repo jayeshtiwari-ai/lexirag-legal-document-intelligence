@@ -1,0 +1,212 @@
+[
+  {
+    "id": 7,
+    "question": "If someone dies or can no longer manage their own affairs, who can use their data rights?",
+    "type": "paraphrased",
+    "expected_source": "a2023-22.txt",
+    "evidence": "right to nominate, in such manner as may be prescribed, any other individual",
+    "top_3": [
+      {
+        "source": "a2023-22.txt",
+        "text": "pose of processing of their personal data, assessment and management of the risk to the rights of the Data Principals, and such other matters regardin"
+      },
+      {
+        "source": "a2023-22.txt",
+        "text": "(8) The purpose referred to in clause (a) of sub-section (7) shall be deemed to no longer be served, if the Data Principal does not\u2013\u2013 (a) approach the"
+      },
+      {
+        "source": "a2023-22.txt",
+        "text": "The Digital Personal Data Protection Bill, 2023 confers rights on individuals to protect their personal data, places obligations on entities that proc"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "question": "What must a user try first before taking a complaint about a company to the data regulator?",
+    "type": "paraphrased",
+    "expected_source": "a2023-22.txt",
+    "evidence": "shall exhaust the opportunity of redressing her grievance under this section",
+    "top_3": [
+      {
+        "source": "a2023-22.txt",
+        "text": "8 of her personal data by Y in a live, video-based customer identification process. Y shall accompany or precede the request for the personal data wit"
+      },
+      {
+        "source": "a2023-22.txt",
+        "text": "Illustration. X, an individual, buys an insurance policy using the mobile app or website of Y, an insurer. She gives to Y her consent for (i) the proc"
+      },
+      {
+        "source": "a2023-22.txt",
+        "text": "Powers and functions of Board.\u2014(1) The Board shall exercise and perform the following powers and functions, namely:\u2014 (a) on receipt of an intimation o"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "question": "Where does the money collected from fines under the data protection law end up?",
+    "type": "paraphrased",
+    "expected_source": "a2023-22.txt",
+    "evidence": "penalties imposed by the Board under this Act, shall be credited to the Consolidated",
+    "top_3": [
+      {
+        "source": "a2023-22.txt",
+        "text": "(2) The Significant Data Fiduciary shall\u2014 (a) appoint a Data Protection Officer who shall\u2014 (i) represent the Significant Data Fiduciary under the prov"
+      },
+      {
+        "source": "a2023-22.txt",
+        "text": "The Digital Personal Data Protection Bill, 2023 confers rights on individuals to protect their personal data, places obligations on entities that proc"
+      },
+      {
+        "source": "a2023-22.txt",
+        "text": "3. Application of Act. CHAPTER II OBLIGATIONS OF DATA FIDUCIARY 4. Grounds for processing personal data. 5. Notice. 6. Consent. 7. Certain legitimate "
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "question": "If a business got my permission before this law started, can it keep using my details?",
+    "type": "paraphrased",
+    "expected_source": "a2023-22.txt",
+    "evidence": "may continue to process the personal data until and unless the Data Principal",
+    "top_3": [
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "39 IX - Third Party Information (Section 11 of RTI Act, 2005) The Right to Information Act also covers individuals/firms/organisations which directly "
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "Judgment: The CIC interpreted Section 3 of the RTI Act to hold that persons applying for information under the Act should apply as natural and individ"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "Thanks are due to my mentors Shri Harsh Jaitli and Dr. K.K. Bandyopadhyay at PRIA for necessary encouragement. It is my pleasure to express my gratitu"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "question": "Which higher court can I approach if I disagree with the tribunal's ruling in a cyber matter?",
+    "type": "paraphrased",
+    "expected_source": "it_act_2000_updated.txt",
+    "evidence": "may file an appeal to the High Court within sixty days",
+    "top_3": [
+      {
+        "source": "it_act_2000_updated.txt",
+        "text": "56. [Staff of the Cyber Appellate Tribunal.] Omitted by the Finance Act, 2017 (7 of 2017), s. 169 (w.e.f. 26-5-2017). 57. Appeal to 1[Appellate Tribun"
+      },
+      {
+        "source": "it_act_2000_updated.txt",
+        "text": "6[49. [Composition of Cyber Appellate Tribunal.] Omitted by the Finance Act, 2017 (7 of 2017), s. 169 (w.e.f. 26-5-2017). 50. [Qualifications for appo"
+      },
+      {
+        "source": "it_act_2000_updated.txt",
+        "text": "by 7 of 2017, s. 169, for section 82 (w.e.f. 26-5-2017) 5. Subs. by s. 169, ibid., for \u2015 the Chairperson Members, adjudicating officers and the staff "
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "question": "How many persons are required for an assembly to be designated an unlawful assembly?",
+    "type": "direct",
+    "expected_source": "BNS2023.txt",
+    "evidence": "An assembly of five or more persons is designated an",
+    "top_3": [
+      {
+        "source": "BNS2023.txt",
+        "text": "189 (5) 151. Knowingly joining or continuing in assembly of five or more persons after it has been commanded to disperse. 189 (6) 150. Hiring, or conn"
+      },
+      {
+        "source": "BNS2023.txt",
+        "text": "189 (7) 157. Harbouring persons hired for an unlawful assembly. 189 (8) 158. Being hired to take part in an unlawful assembly or riot. 189 (9) 158. or"
+      },
+      {
+        "source": "BNS2023.txt",
+        "text": "Unlawful assembly. 189 (1) 141. Unlawful assembly. 189 (2) 143. Punishment. 189 (3) 145. Joining or continuing in unlawful assembly, knowing it has be"
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "question": "In the slum clearance complaint, what did the commission decide about charging the woman after the office answered late?",
+    "type": "paraphrased",
+    "expected_source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+    "evidence": "appellant should be provided information without costs as per the stipulation",
+    "top_3": [
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "42 1. Commission not a forum for execution of a court decree [Sec. 18(1)(e) of the RTI Act] Case: In the case of Ajay Goel vs. D.C.P. (Appeal No.CIC/A"
+      },
+      {
+        "source": "a2023-22.txt",
+        "text": "(11) On completion of the inquiry and after giving the person concerned an opportunity of being heard, the Board may for reasons to be recorded in wri"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "Urban Development Department, Delhi (Appeal No.CIC/WB/C/2006/00182, dated 29/6/2006), the applicant had applied for certain information regarding slum"
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "question": "How can someone who cannot read or write file a request for government records?",
+    "type": "paraphrased",
+    "expected_source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+    "evidence": "Oral requests shall be reduced in writing with the assistance of the PIO",
+    "top_3": [
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "\u2022 Take notes, extracts or certified copies of documents/records/samples. \u2022 Obtain information in printed or electronic form, e.g., printouts, diskette"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "The records supplied by a third party but held by a public authority are included within the definition of \u201cinformation\u201d under the RTI Act, and can be"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "1. File notings not exempt from disclosure [Secs. 2(i) and 2(j) of the RTI Act] Case: In the case of Satyapal vs. CPIO, TCIL (Appeal No.ICPB/A-1/CIC/2"
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "question": "Can another company or person simply veto the release of records that concern them?",
+    "type": "paraphrased",
+    "expected_source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+    "evidence": "does not give a third party an automatic right",
+    "top_3": [
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "The Appellate Authority of the public authority, informed the appellant that the information asked for all the years can be given to the applicant, ex"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "Even if the information is barred from disclosure then the public authority is to examine if it would be in the public interest to disclose the inform"
+      },
+      {
+        "source": "a2023-22.txt",
+        "text": "to any contract entered into with any person outside the territory of India by any person based in India; (e) the processing is necessary for a scheme"
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "question": "Can very old government records be released even if they would normally be exempt?",
+    "type": "paraphrased",
+    "expected_source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+    "evidence": "relates to a period 20 years prior to the date of application",
+    "top_3": [
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "The Appellate Authority of the public authority, informed the appellant that the information asked for all the years can be given to the applicant, ex"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "It held that there was no obligation on the part of any public authority to provide nonexistent information in terms of Section 2(j) of the RTI Act if"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "\u2022 Take notes, extracts or certified copies of documents/records/samples. \u2022 Obtain information in printed or electronic form, e.g., printouts, diskette"
+      }
+    ]
+  }
+]

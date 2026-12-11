@@ -1,0 +1,233 @@
+[
+  {
+    "id": 8,
+    "question": "What must a user try first before taking a complaint about a company to the data regulator?",
+    "type": "paraphrased",
+    "expected_source": "a2023-22.txt",
+    "evidence": "shall exhaust the opportunity of redressing her grievance under this section",
+    "top_3": [
+      {
+        "source": "a2023-22.txt",
+        "text": "8 of her personal data by Y in a live, video-based customer identification process. Y shall accompany or precede the request for the personal data wit"
+      },
+      {
+        "source": "a2023-22.txt",
+        "text": "Illustration. X, an individual, buys an insurance policy using the mobile app or website of Y, an insurer. She gives to Y her consent for (i) the proc"
+      },
+      {
+        "source": "a2023-22.txt",
+        "text": "Powers and functions of Board.\u2014(1) The Board shall exercise and perform the following powers and functions, namely:\u2014 (a) on receipt of an intimation o"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "question": "Where does the money collected from fines under the data protection law end up?",
+    "type": "paraphrased",
+    "expected_source": "a2023-22.txt",
+    "evidence": "penalties imposed by the Board under this Act, shall be credited to the Consolidated",
+    "top_3": [
+      {
+        "source": "a2023-22.txt",
+        "text": "24 THE SCHEDULE [See section 33 (1)] Sl. No. Breach of provisions of this Act or rules made thereunder Penalty (1) (2) (3) 1. Breach in observing the "
+      },
+      {
+        "source": "a2023-22.txt",
+        "text": "The Digital Personal Data Protection Bill, 2023 confers rights on individuals to protect their personal data, places obligations on entities that proc"
+      },
+      {
+        "source": "it_act_2000_updated.txt",
+        "text": "Compensation for failure to protect data.\u2013Where a body corporate, possessing, dealing or handling any sensitive personal data or information in a comp"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "question": "If a business got my permission before this law started, can it keep using my details?",
+    "type": "paraphrased",
+    "expected_source": "a2023-22.txt",
+    "evidence": "may continue to process the personal data until and unless the Data Principal",
+    "top_3": [
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "39 IX - Third Party Information (Section 11 of RTI Act, 2005) The Right to Information Act also covers individuals/firms/organisations which directly "
+      },
+      {
+        "source": "it_act_2000_updated.txt",
+        "text": "Retention of electronic records.\u2014(1) Where any law provides that documents, records or information shall be retained for any specific period, then, th"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "Citizens can ask for information about these firms from the public authorities, which maintain their records. 1. Third Party has no absolute right to "
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "question": "Can the government stop businesses from sending people's information to certain foreign countries?",
+    "type": "paraphrased",
+    "expected_source": "a2023-22.txt",
+    "evidence": "restrict the transfer of personal data by a Data Fiduciary for processing",
+    "top_3": [
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "Many colonial governments had introduced legislations to protect \u2018official secrecy\u2019; most governments continued such restrictions even after independe"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "39 IX - Third Party Information (Section 11 of RTI Act, 2005) The Right to Information Act also covers individuals/firms/organisations which directly "
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "The PIO of a public authority can deny the following categories of information under the Act: \u2022 Information whose disclosure will affect the security "
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "question": "When is a website or platform company not held responsible for what its users upload?",
+    "type": "paraphrased",
+    "expected_source": "it_act_2000_updated.txt",
+    "evidence": "intermediary shall not be liable for any third party information, data, or communication link",
+    "top_3": [
+      {
+        "source": "a2023-22.txt",
+        "text": "Illustration. X, an individual, is the user of an online shopping app or website operated by Y, an e-commerce service provider. X consents to the proc"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "Judgment: The CIC held that a bank is under duty to maintain the secrecy of accounts of its customers, who are also third party. The CIC further held "
+      },
+      {
+        "source": "it_act_2000_updated.txt",
+        "text": "hosted in any computer resource. (2) The procedure and safeguards subject to which such blocking for access by the public may be carried out, shall be"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "question": "Which higher court can I approach if I disagree with the tribunal's ruling in a cyber matter?",
+    "type": "paraphrased",
+    "expected_source": "it_act_2000_updated.txt",
+    "evidence": "may file an appeal to the High Court within sixty days",
+    "top_3": [
+      {
+        "source": "it_act_2000_updated.txt",
+        "text": "56. [Staff of the Cyber Appellate Tribunal.] Omitted by the Finance Act, 2017 (7 of 2017), s. 169 (w.e.f. 26-5-2017). 57. Appeal to 1[Appellate Tribun"
+      },
+      {
+        "source": "it_act_2000_updated.txt",
+        "text": "60. Limitation.\u2013The provisions of the Limitation Act, 1963 (36 of 1963), shall, as far as may be, apply to an appeal made to the 1[Appellate Tribunal]"
+      },
+      {
+        "source": "it_act_2000_updated.txt",
+        "text": "by 7 of 2017, s. 169, for section 82 (w.e.f. 26-5-2017) 5. Subs. by s. 169, ibid., for \u2015 the Chairperson Members, adjudicating officers and the staff "
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "question": "Am I allowed to criticise government policies without being charged with endangering the country's unity?",
+    "type": "paraphrased",
+    "expected_source": "BNS2023.txt",
+    "evidence": "Comments expressing disapprobation of the measures, or administrative or other action",
+    "top_3": [
+      {
+        "source": "BNS2023.txt",
+        "text": "151. Assaulting President, Governor, etc., with intent to compel or restrain exercise of any lawful power. 152. Act endangering sovereignty, unity and"
+      },
+      {
+        "source": "BNS2023.txt",
+        "text": "Deleted 124A. Sedition 152. Acts endangering sovereignty, unity and integrity of India. New Section 153. Waging war against Government of any foreign "
+      },
+      {
+        "source": "BNS2023.txt",
+        "text": "151. Whoever, with the intention of inducing or compelling the President of India, or Governor of any State, to exercise or refrain from exercising in"
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "question": "In the slum clearance complaint, what did the commission decide about charging the woman after the office answered late?",
+    "type": "paraphrased",
+    "expected_source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+    "evidence": "appellant should be provided information without costs as per the stipulation",
+    "top_3": [
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "Urban Development Department, Delhi (Appeal No.CIC/WB/C/2006/00182, dated 29/6/2006), the applicant had applied for certain information regarding slum"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "The Commission ordered the public authority to provide her with the information asked. It was also held that asking the reasons for filing the applica"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "Section 19(8)(b) - In its decision, the Central Information Commission or State Information Commission, as the case may be, has the power to require t"
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "question": "How can someone who cannot read or write file a request for government records?",
+    "type": "paraphrased",
+    "expected_source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+    "evidence": "Oral requests shall be reduced in writing with the assistance of the PIO",
+    "top_3": [
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "Provisions involved: Section 6(1) - A person, who desires to obtain any information under this Act, shall make a request in writing or through electro"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "The records supplied by a third party but held by a public authority are included within the definition of \u201cinformation\u201d under the RTI Act, and can be"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "\u2022 Take notes, extracts or certified copies of documents/records/samples. \u2022 Obtain information in printed or electronic form, e.g., printouts, diskette"
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "question": "Can another company or person simply veto the release of records that concern them?",
+    "type": "paraphrased",
+    "expected_source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+    "evidence": "does not give a third party an automatic right",
+    "top_3": [
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "Citizens can ask for information about these firms from the public authorities, which maintain their records. 1. Third Party has no absolute right to "
+      },
+      {
+        "source": "BNS2023.txt",
+        "text": "r fraudulently, by cancellation or otherwise, alters a document or an electronic record in any material part thereof, after it has been made, executed"
+      },
+      {
+        "source": "it_act_2000_updated.txt",
+        "text": "(3) On suspension of a Digital Signature Certificate under this section, the Certifying Authority shall communicate the same to the subscriber. 38. Re"
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "question": "Can very old government records be released even if they would normally be exempt?",
+    "type": "paraphrased",
+    "expected_source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+    "evidence": "relates to a period 20 years prior to the date of application",
+    "top_3": [
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "The Appellate Authority of the public authority, informed the appellant that the information asked for all the years can be given to the applicant, ex"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "It held that there was no obligation on the part of any public authority to provide nonexistent information in terms of Section 2(j) of the RTI Act if"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "Lt. General, Army Headquarters (CIC/AT/2006/20, dated 23/3/2006), the applicant had sought certain information regarding the copy of an order pertaini"
+      }
+    ]
+  }
+]

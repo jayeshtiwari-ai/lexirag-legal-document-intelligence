@@ -1,0 +1,68 @@
+# GitHub Actions quality gate for LexiRAG.
+# Runs unit tests and the 50-question retrieval benchmark on every push/PR to catch regressions.
+
+name: RAG Evaluation
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+
+    steps:
+      # Check out the repository files including data/docs/, data/questions.json, and results/baseline.json.
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      # Set up Python 3.11 with pip wheel caching to speed up dependency installation.
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      # Install CPU-only PyTorch first so pip does not download multi-gigabyte CUDA GPU packages.
+      - name: Install CPU-only PyTorch
+        run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+
+      # Install the project's pinned dependencies from requirements.txt.
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      # Cache downloaded Hugging Face models across workflow runs to avoid repeated downloads.
+      - name: Cache Hugging Face models
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: hf-models-v1
+
+      # Run fast unit and answer-key validation tests before starting the full benchmark.
+      - name: Run unit tests
+        run: pytest -q
+
+      # Run the 50-question evaluation benchmark and enforce the quality gate thresholds.
+      - name: Run retrieval evaluation gate
+        run: python -m eval.run_eval
+
+      # Append the Markdown benchmark tables to the GitHub Actions run summary even if the gate fails.
+      - name: Publish summary table
+        if: always()
+        run: |
+          if [ -f results/results.md ]; then
+            cat results/results.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      # Upload results/ (JSON, Markdown report, baseline, and failure logs) as a build artifact.
+      - name: Upload evaluation results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: eval-results
+          path: results/

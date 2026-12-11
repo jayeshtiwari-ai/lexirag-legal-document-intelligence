@@ -1,0 +1,352 @@
+[
+  {
+    "id": 1,
+    "question": "Within what period must an appeal against an order of the Data Protection Board be filed?",
+    "source_file": "a2023-22.txt",
+    "evidence": "filed within a period of sixty days from the date of",
+    "type": "direct"
+  },
+  {
+    "id": 2,
+    "question": "For what term do the Chairperson and other Members of the Board hold office?",
+    "source_file": "a2023-22.txt",
+    "evidence": "Members shall hold office for a term of two years",
+    "type": "direct"
+  },
+  {
+    "id": 3,
+    "question": "In the event of a personal data breach, who must the Data Fiduciary inform?",
+    "source_file": "a2023-22.txt",
+    "evidence": "give the Board and each affected Data Principal, intimation of such breach",
+    "type": "direct"
+  },
+  {
+    "id": 4,
+    "question": "What kind of consent must a Data Fiduciary obtain before processing the personal data of a child?",
+    "source_file": "a2023-22.txt",
+    "evidence": "obtain verifiable consent of the parent of such child",
+    "type": "direct"
+  },
+  {
+    "id": 5,
+    "question": "What kind of auditor must a Significant Data Fiduciary appoint to carry out data audit?",
+    "source_file": "a2023-22.txt",
+    "evidence": "appoint an independent data auditor to carry out data audit",
+    "type": "direct"
+  },
+  {
+    "id": 6,
+    "question": "With what ease should a Data Principal be able to withdraw her consent?",
+    "source_file": "a2023-22.txt",
+    "evidence": "ease of doing so being comparable to the ease with which",
+    "type": "direct"
+  },
+  {
+    "id": 7,
+    "question": "If someone dies or can no longer manage their own affairs, who can use their data rights?",
+    "source_file": "a2023-22.txt",
+    "evidence": "right to nominate, in such manner as may be prescribed, any other individual",
+    "type": "paraphrased"
+  },
+  {
+    "id": 8,
+    "question": "What must a user try first before taking a complaint about a company to the data regulator?",
+    "source_file": "a2023-22.txt",
+    "evidence": "shall exhaust the opportunity of redressing her grievance under this section",
+    "type": "paraphrased"
+  },
+  {
+    "id": 9,
+    "question": "Are companies allowed to follow kids around online or show them personalised ads?",
+    "source_file": "a2023-22.txt",
+    "evidence": "not undertake tracking or behavioural monitoring of children or targeted",
+    "type": "paraphrased"
+  },
+  {
+    "id": 10,
+    "question": "Where does the money collected from fines under the data protection law end up?",
+    "source_file": "a2023-22.txt",
+    "evidence": "penalties imposed by the Board under this Act, shall be credited to the Consolidated",
+    "type": "paraphrased"
+  },
+  {
+    "id": 11,
+    "question": "If a business got my permission before this law started, can it keep using my details?",
+    "source_file": "a2023-22.txt",
+    "evidence": "may continue to process the personal data until and unless the Data Principal",
+    "type": "paraphrased"
+  },
+  {
+    "id": 12,
+    "question": "Can the government stop businesses from sending people's information to certain foreign countries?",
+    "source_file": "a2023-22.txt",
+    "evidence": "restrict the transfer of personal data by a Data Fiduciary for processing",
+    "type": "paraphrased"
+  },
+  {
+    "id": 13,
+    "question": "What is the punishment for identity theft by using another person's password or electronic signature?",
+    "source_file": "it_act_2000_updated.txt",
+    "evidence": "also be liable to fine which may extend to rupees one lakh.",
+    "type": "direct"
+  },
+  {
+    "id": 14,
+    "question": "What is the maximum imprisonment for cyber terrorism?",
+    "source_file": "it_act_2000_updated.txt",
+    "evidence": "punishable with imprisonment which may extend to imprisonment for life",
+    "type": "direct"
+  },
+  {
+    "id": 15,
+    "question": "Up to what claim amount can an adjudicating officer exercise jurisdiction?",
+    "source_file": "it_act_2000_updated.txt",
+    "evidence": "claim for injury or damage does not exceed rupees five crore",
+    "type": "direct"
+  },
+  {
+    "id": 16,
+    "question": "When can no appeal be made to the Appellate Tribunal against an adjudicating officer's order?",
+    "source_file": "it_act_2000_updated.txt",
+    "evidence": "from an order made by an adjudicating officer with the consent of the parties",
+    "type": "direct"
+  },
+  {
+    "id": 17,
+    "question": "What is the maximum imprisonment for securing unauthorised access to a protected system?",
+    "source_file": "it_act_2000_updated.txt",
+    "evidence": "which may extend to ten years and shall also be liable to fine",
+    "type": "direct"
+  },
+  {
+    "id": 18,
+    "question": "For how long can a Digital Signature Certificate be suspended without hearing the subscriber?",
+    "source_file": "it_act_2000_updated.txt",
+    "evidence": "for a period exceeding fifteen days unless the subscriber has been given",
+    "type": "direct"
+  },
+  {
+    "id": 19,
+    "question": "How is a penalty imposed or compensation awarded under the IT Act recovered if it is not paid?",
+    "source_file": "it_act_2000_updated.txt",
+    "evidence": "recovered as an arrear of land revenue and the licence or the",
+    "type": "direct"
+  },
+  {
+    "id": 20,
+    "question": "Which agency serves as the national agency for cyber security incident response?",
+    "source_file": "it_act_2000_updated.txt",
+    "evidence": "Indian Computer Emergency Response Team shall serve as the national agency",
+    "type": "direct"
+  },
+  {
+    "id": 21,
+    "question": "When is a website or platform company not held responsible for what its users upload?",
+    "source_file": "it_act_2000_updated.txt",
+    "evidence": "intermediary shall not be liable for any third party information, data, or communication link",
+    "type": "paraphrased"
+  },
+  {
+    "id": 22,
+    "question": "What happens to someone who secretly photographs another person's intimate body parts and shares the picture?",
+    "source_file": "it_act_2000_updated.txt",
+    "evidence": "captures, publishes or transmits the image of a private area of any person",
+    "type": "paraphrased"
+  },
+  {
+    "id": 23,
+    "question": "Is a deal still enforceable if the offer and acceptance were exchanged only online?",
+    "source_file": "it_act_2000_updated.txt",
+    "evidence": "shall not be deemed to be unenforceable solely on the ground",
+    "type": "paraphrased"
+  },
+  {
+    "id": 24,
+    "question": "If I let my secret signing key leak, until when am I responsible for its misuse?",
+    "source_file": "it_act_2000_updated.txt",
+    "evidence": "liable till he has informed the Certifying Authority that the private key",
+    "type": "paraphrased"
+  },
+  {
+    "id": 25,
+    "question": "Which higher court can I approach if I disagree with the tribunal's ruling in a cyber matter?",
+    "source_file": "it_act_2000_updated.txt",
+    "evidence": "may file an appeal to the High Court within sixty days",
+    "type": "paraphrased"
+  },
+  {
+    "id": 26,
+    "question": "What constitutes the offence of an affray?",
+    "source_file": "BNS2023.txt",
+    "evidence": "by fighting in a public place, disturb the public peace",
+    "type": "direct"
+  },
+  {
+    "id": 27,
+    "question": "How many persons are required for an assembly to be designated an unlawful assembly?",
+    "source_file": "BNS2023.txt",
+    "evidence": "An assembly of five or more persons is designated an",
+    "type": "direct"
+  },
+  {
+    "id": 28,
+    "question": "What is the punishment for snatching?",
+    "source_file": "BNS2023.txt",
+    "evidence": "Whoever commits snatching, shall be punished with imprisonment of either description",
+    "type": "direct"
+  },
+  {
+    "id": 29,
+    "question": "Within how many years of marriage must a woman's unnatural death occur to be called dowry death?",
+    "source_file": "BNS2023.txt",
+    "evidence": "occurs otherwise than under normal circumstances within seven years",
+    "type": "direct"
+  },
+  {
+    "id": 30,
+    "question": "What punishment applies when a group of five or more persons commits murder on the ground of race, caste or community?",
+    "source_file": "BNS2023.txt",
+    "evidence": "each member of such group shall be punished with death",
+    "type": "direct"
+  },
+  {
+    "id": 31,
+    "question": "When does theft become robbery?",
+    "source_file": "BNS2023.txt",
+    "evidence": "or in carrying away or attempting to carry away property obtained by the theft",
+    "type": "direct"
+  },
+  {
+    "id": 32,
+    "question": "For the purpose of calculating fractions of punishment, how many years is imprisonment for life reckoned as?",
+    "source_file": "BNS2023.txt",
+    "evidence": "life shall be reckoned as equivalent to imprisonment for twenty years",
+    "type": "direct"
+  },
+  {
+    "id": 33,
+    "question": "What is the punishment for theft by a clerk or servant of property in possession of the master?",
+    "source_file": "BNS2023.txt",
+    "evidence": "being a clerk or servant, or being employed in the capacity",
+    "type": "direct"
+  },
+  {
+    "id": 34,
+    "question": "What happens to a driver who kills someone through careless driving and flees without informing the authorities?",
+    "source_file": "BNS2023.txt",
+    "evidence": "escapes without reporting it to a police officer or a Magistrate",
+    "type": "paraphrased"
+  },
+  {
+    "id": 35,
+    "question": "How long can a doctor be jailed if a patient dies due to negligence during treatment?",
+    "source_file": "BNS2023.txt",
+    "evidence": "performing medical procedure, he shall be punished with imprisonment",
+    "type": "paraphrased"
+  },
+  {
+    "id": 36,
+    "question": "Is a person guilty of a crime if someone drugged them secretly and they did not know what they were doing?",
+    "source_file": "BNS2023.txt",
+    "evidence": "by reason of intoxication, incapable of knowing the nature of the act",
+    "type": "paraphrased"
+  },
+  {
+    "id": 37,
+    "question": "Am I allowed to criticise government policies without being charged with endangering the country's unity?",
+    "source_file": "BNS2023.txt",
+    "evidence": "Comments expressing disapprobation of the measures, or administrative or other action",
+    "type": "paraphrased"
+  },
+  {
+    "id": 38,
+    "question": "If a boss deducts provident fund money from salaries but never deposits it, how does the law treat that money?",
+    "source_file": "BNS2023.txt",
+    "evidence": "to a Provident Fund or Family Pension Fund established by any law for",
+    "type": "paraphrased"
+  },
+  {
+    "id": 39,
+    "question": "Within how many days must a public authority transfer an RTI application to the correct public authority?",
+    "source_file": "PRIA-AnalysisOf-CIC-Judgements.txt",
+    "evidence": "transfer the application to the other public authority within five days",
+    "type": "direct"
+  },
+  {
+    "id": 40,
+    "question": "Within what time must a PIO provide information that relates to the life and liberty of a person?",
+    "source_file": "PRIA-AnalysisOf-CIC-Judgements.txt",
+    "evidence": "information relates to life and liberty of a person, then the PIOs must provide",
+    "type": "direct"
+  },
+  {
+    "id": 41,
+    "question": "Against which officer did the CIC recommend disciplinary action by extending the meaning of Section 20(2)?",
+    "source_file": "PRIA-AnalysisOf-CIC-Judgements.txt",
+    "evidence": "CIC recommended disciplinary action against an Appellate Officer by",
+    "type": "direct"
+  },
+  {
+    "id": 42,
+    "question": "In Mangto Ram's case, within what time were the police ordered to give the status of the investigation?",
+    "source_file": "PRIA-AnalysisOf-CIC-Judgements.txt",
+    "evidence": "provide the status of the investigation to the appellant within three weeks",
+    "type": "direct"
+  },
+  {
+    "id": 43,
+    "question": "What did the CIC hold about the time between asking for further fees and their payment?",
+    "source_file": "PRIA-AnalysisOf-CIC-Judgements.txt",
+    "evidence": "between asking for the additional/further fees by the PIO and its final payment",
+    "type": "direct"
+  },
+  {
+    "id": 44,
+    "question": "What happens to an officer who refuses to cooperate when a PIO seeks his assistance?",
+    "source_file": "PRIA-AnalysisOf-CIC-Judgements.txt",
+    "evidence": "refuses to cooperate; then this officer shall be treated as a PIO",
+    "type": "direct"
+  },
+  {
+    "id": 45,
+    "question": "Why did the Commission refuse to give candidates access to their answer scripts in the Teresa Irish case?",
+    "source_file": "PRIA-AnalysisOf-CIC-Judgements.txt",
+    "evidence": "there is a fiduciary relationship, which exists between the examiner and the authority",
+    "type": "direct"
+  },
+  {
+    "id": 46,
+    "question": "What did the CIC hold about how an appeal should be drafted?",
+    "source_file": "PRIA-AnalysisOf-CIC-Judgements.txt",
+    "evidence": "appeal should be drafted in a simple and direct manner and must be brief",
+    "type": "direct"
+  },
+  {
+    "id": 47,
+    "question": "In the slum clearance complaint, what did the commission decide about charging the woman after the office answered late?",
+    "source_file": "PRIA-AnalysisOf-CIC-Judgements.txt",
+    "evidence": "appellant should be provided information without costs as per the stipulation",
+    "type": "paraphrased"
+  },
+  {
+    "id": 48,
+    "question": "How can someone who cannot read or write file a request for government records?",
+    "source_file": "PRIA-AnalysisOf-CIC-Judgements.txt",
+    "evidence": "Oral requests shall be reduced in writing with the assistance of the PIO",
+    "type": "paraphrased"
+  },
+  {
+    "id": 49,
+    "question": "Can another company or person simply veto the release of records that concern them?",
+    "source_file": "PRIA-AnalysisOf-CIC-Judgements.txt",
+    "evidence": "does not give a third party an automatic right",
+    "type": "paraphrased"
+  },
+  {
+    "id": 50,
+    "question": "Can very old government records be released even if they would normally be exempt?",
+    "source_file": "PRIA-AnalysisOf-CIC-Judgements.txt",
+    "evidence": "relates to a period 20 years prior to the date of application",
+    "type": "paraphrased"
+  }
+]

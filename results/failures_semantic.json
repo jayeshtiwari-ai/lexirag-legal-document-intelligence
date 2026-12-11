@@ -1,0 +1,191 @@
+[
+  {
+    "id": 8,
+    "question": "What must a user try first before taking a complaint about a company to the data regulator?",
+    "type": "paraphrased",
+    "expected_source": "a2023-22.txt",
+    "evidence": "shall exhaust the opportunity of redressing her grievance under this section",
+    "top_3": [
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "Provisions involved: Section 20(2) - Where the Central Information Commission or the State Information Commission, as the case may be, at the time of "
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "Section 19(8)(b) - In its decision, the Central Information Commission or State Information Commission, as the case may be, has the power to require t"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "Provisions involved: Section 18(1) - Subject to the provisions of this Act, it shall be the duty of the Central Information Commission or State Inform"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "question": "Where does the money collected from fines under the data protection law end up?",
+    "type": "paraphrased",
+    "expected_source": "a2023-22.txt",
+    "evidence": "penalties imposed by the Board under this Act, shall be credited to the Consolidated",
+    "top_3": [
+      {
+        "source": "a2023-22.txt",
+        "text": "3. Application of Act. CHAPTER II OBLIGATIONS OF DATA FIDUCIARY 4. Grounds for processing personal data. 5. Notice. 6. Consent. 7. Certain legitimate "
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "d or information is furnished, so however, the total amount of such penalty shall not exceed twenty-five thousand rupees: Provided that the Central Pu"
+      },
+      {
+        "source": "a2023-22.txt",
+        "text": "penalty as provided in this Act; (c) on a complaint made by a Data Principal in respect of a breach in observance by a Consent Manager of its obligati"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "question": "If a business got my permission before this law started, can it keep using my details?",
+    "type": "paraphrased",
+    "expected_source": "a2023-22.txt",
+    "evidence": "may continue to process the personal data until and unless the Data Principal",
+    "top_3": [
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "Judgment: The CIC interpreted Section 3 of the RTI Act to hold that persons applying for information under the Act should apply as natural and individ"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "34 Provisions involved: Section 8(1) - Notwithstanding anything contained in this Act, there shall be no obligation to give any citizen,\u2014 (e) informat"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "Provisions involved: Section 8(1) - Notwithstanding anything contained in this Act, there shall be no obligation to give any citizen,\u2014 (e) Information"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "question": "When can no appeal be made to the Appellate Tribunal against an adjudicating officer's order?",
+    "type": "direct",
+    "expected_source": "it_act_2000_updated.txt",
+    "evidence": "from an order made by an adjudicating officer with the consent of the parties",
+    "top_3": [
+      {
+        "source": "it_act_2000_updated.txt",
+        "text": "(3) Every appeal under sub-section (1) shall be filed within a period of forty-five days from the date on which a copy of the order made by the Contro"
+      },
+      {
+        "source": "it_act_2000_updated.txt",
+        "text": "(5) The 1[Appellate Tribunal] shall send a copy of every order made by it to the parties to the appeal and to the concerned Controller or adjudicating"
+      },
+      {
+        "source": "a2023-22.txt",
+        "text": "(2) Every appeal under sub-section (1) shall be filed within a period of sixty days from the date of receipt of the order or direction appealed agains"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "question": "What is the maximum imprisonment for securing unauthorised access to a protected system?",
+    "type": "direct",
+    "expected_source": "it_act_2000_updated.txt",
+    "evidence": "which may extend to ten years and shall also be liable to fine",
+    "top_3": [
+      {
+        "source": "BNS2023.txt",
+        "text": "258. Whoever, being in any office which gives him legal authority to commit persons for trial or to confinement, or to keep persons in confinement, co"
+      },
+      {
+        "source": "BNS2023.txt",
+        "text": "with imprisonment of either description for a term which may extend to seven years, or with fine, or with both. Commitment for trial or confinement by"
+      },
+      {
+        "source": "BNS2023.txt",
+        "text": "158. Whoever knowingly aids or assists any State prisoner or prisoner of war in escaping from lawful custody, or rescues or attempts to rescue any suc"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "question": "Which higher court can I approach if I disagree with the tribunal's ruling in a cyber matter?",
+    "type": "paraphrased",
+    "expected_source": "it_act_2000_updated.txt",
+    "evidence": "may file an appeal to the High Court within sixty days",
+    "top_3": [
+      {
+        "source": "it_act_2000_updated.txt",
+        "text": "1. Ins. by Act 10 of 2009, s. 23 (w.e.f. 27-10-2009). 2. Subs. by Act 7 of 2017, s. 169, for \u2015Cyber Appellate Tribunal\u2016 (w.e.f. 26-5-2017) 3. Subs. by"
+      },
+      {
+        "source": "it_act_2000_updated.txt",
+        "text": "by 7 of 2017, s. 169, for section 82 (w.e.f. 26-5-2017) 5. Subs. by s. 169, ibid., for \u2015 the Chairperson Members, adjudicating officers and the staff "
+      },
+      {
+        "source": "it_act_2000_updated.txt",
+        "text": "56. [Staff of the Cyber Appellate Tribunal.] Omitted by the Finance Act, 2017 (7 of 2017), s. 169 (w.e.f. 26-5-2017). 57. Appeal to 1[Appellate Tribun"
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "question": "How can someone who cannot read or write file a request for government records?",
+    "type": "paraphrased",
+    "expected_source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+    "evidence": "Oral requests shall be reduced in writing with the assistance of the PIO",
+    "top_3": [
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "\u2022 Take notes, extracts or certified copies of documents/records/samples. \u2022 Obtain information in printed or electronic form, e.g., printouts, diskette"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "The records supplied by a third party but held by a public authority are included within the definition of \u201cinformation\u201d under the RTI Act, and can be"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "34 Provisions involved: Section 8(1) - Notwithstanding anything contained in this Act, there shall be no obligation to give any citizen,\u2014 (e) informat"
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "question": "Can another company or person simply veto the release of records that concern them?",
+    "type": "paraphrased",
+    "expected_source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+    "evidence": "does not give a third party an automatic right",
+    "top_3": [
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "Even if the information is barred from disclosure then the public authority is to examine if it would be in the public interest to disclose the inform"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "38 The Commission held that every public authority, particularly after the implementation of the Right to Information Act must take all measures in pu"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "Citizens can ask for information about these firms from the public authorities, which maintain their records. 1. Third Party has no absolute right to "
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "question": "Can very old government records be released even if they would normally be exempt?",
+    "type": "paraphrased",
+    "expected_source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+    "evidence": "relates to a period 20 years prior to the date of application",
+    "top_3": [
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "The Appellate Authority of the public authority, informed the appellant that the information asked for all the years can be given to the applicant, ex"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "It held that there was no obligation on the part of any public authority to provide nonexistent information in terms of Section 2(j) of the RTI Act if"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "\u2022 Take notes, extracts or certified copies of documents/records/samples. \u2022 Obtain information in printed or electronic form, e.g., printouts, diskette"
+      }
+    ]
+  }
+]

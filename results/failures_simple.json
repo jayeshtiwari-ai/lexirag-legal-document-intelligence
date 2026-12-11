@@ -1,0 +1,401 @@
+[
+  {
+    "id": 8,
+    "question": "What must a user try first before taking a complaint about a company to the data regulator?",
+    "type": "paraphrased",
+    "expected_source": "a2023-22.txt",
+    "evidence": "shall exhaust the opportunity of redressing her grievance under this section",
+    "top_3": [
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": ") - In its decision, the Central Information Commission or State Information Commission, as the case may be, has the power to require the public autho"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": " Provisions involved: Section 20(2) - Where the Central Information Commission or the State Information Commission, as the case may be, at the time of"
+      },
+      {
+        "source": "a2023-22.txt",
+        "text": ", to direct any urgent remedial or mitigation measures in the event of a personal data breach, and to inquire into such personal data breach and impos"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "question": "Where does the money collected from fines under the data protection law end up?",
+    "type": "paraphrased",
+    "expected_source": "a2023-22.txt",
+    "evidence": "penalties imposed by the Board under this Act, shall be credited to the Consolidated",
+    "top_3": [
+      {
+        "source": "a2023-22.txt",
+        "text": "tion of monetary penalty by the Board on a Data Fiduciary in two or more instances; and (b) advises, in the interests of the general public, the block"
+      },
+      {
+        "source": "a2023-22.txt",
+        "text": ", to direct any urgent remedial or mitigation measures in the event of a personal data breach, and to inquire into such personal data breach and impos"
+      },
+      {
+        "source": "a2023-22.txt",
+        "text": " determining the amount of monetary penalty to be imposed under sub-section (1), the Board shall have regard to the following matters, namely:\u2014 (a) th"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "question": "If a business got my permission before this law started, can it keep using my details?",
+    "type": "paraphrased",
+    "expected_source": "a2023-22.txt",
+    "evidence": "may continue to process the personal data until and unless the Data Principal",
+    "top_3": [
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "ently. Provisions involved: Section 10(1) - Where a request for access to information is rejected on the ground that it is in relation to information "
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "ed [Section 10(1)] 37-38 IX Third Party Information Disclosure (Section 11 of the RTI Act 2005) 39-40 1 Third Party has no absolute right to refuse in"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "ation.\n\n39\n\nIX - Third Party Information (Section 11 of RTI Act, 2005) The Right to Information Act also covers individuals/firms/organisations which "
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "question": "Can the government stop businesses from sending people's information to certain foreign countries?",
+    "type": "paraphrased",
+    "expected_source": "a2023-22.txt",
+    "evidence": "restrict the transfer of personal data by a Data Fiduciary for processing",
+    "top_3": [
+      {
+        "source": "a2023-22.txt",
+        "text": "rocessing to such country or territory outside India as may be so notified. (2) Nothing contained in this section shall restrict the applicability of "
+      },
+      {
+        "source": "it_act_2000_updated.txt",
+        "text": "of 2009, s. 33, for sub-section (2) (w.e.f. 27-10-2009). 2. Subs. by s. 34, ibid., for section 69 (w.e.f. 27-10-2009).\n\n27\n\n(4) The subscriber or inte"
+      },
+      {
+        "source": "a2023-22.txt",
+        "text": "ty of being heard to that Data Fiduciary, on being satisfied that it is necessary or expedient so to do, in the interests of the general public, for r"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "question": "When can no appeal be made to the Appellate Tribunal against an adjudicating officer's order?",
+    "type": "direct",
+    "expected_source": "it_act_2000_updated.txt",
+    "evidence": "from an order made by an adjudicating officer with the consent of the parties",
+    "top_3": [
+      {
+        "source": "it_act_2000_updated.txt",
+        "text": "ve days from the date on which a copy of the order made by the Controller or the adjudicating officer is received by the person aggrieved and it shall"
+      },
+      {
+        "source": "a2023-22.txt",
+        "text": " by the Board under this Act may prefer an appeal before the Appellate Tribunal. (2) Every appeal under sub-section (1) shall be filed within a period"
+      },
+      {
+        "source": "it_act_2000_updated.txt",
+        "text": "Government shall specify by order the matters and places with respect to which such officers shall exercise their jurisdiction. (5) Every adjudicating"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "question": "What is the maximum imprisonment for securing unauthorised access to a protected system?",
+    "type": "direct",
+    "expected_source": "it_act_2000_updated.txt",
+    "evidence": "which may extend to ten years and shall also be liable to fine",
+    "top_3": [
+      {
+        "source": "BNS2023.txt",
+        "text": "luable security or of constraining the person confined or any person interested in such person to do anything illegal or to give any information which"
+      },
+      {
+        "source": "BNS2023.txt",
+        "text": "fully confines any person shall be punished with imprisonment of either description for a term which may extend to one year, or with fine which may ex"
+      },
+      {
+        "source": "BNS2023.txt",
+        "text": "offences mentioned in sections 153 and 154, shall be punished with imprisonment of either description for a term which may extend to seven years, and "
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "question": "When is a website or platform company not held responsible for what its users upload?",
+    "type": "paraphrased",
+    "expected_source": "it_act_2000_updated.txt",
+    "evidence": "intermediary shall not be liable for any third party information, data, or communication link",
+    "top_3": [
+      {
+        "source": "it_act_2000_updated.txt",
+        "text": "the case may be, are expressed in electronic form or by means of an electronic records, such contract shall not be deemed to be unenforceable solely o"
+      },
+      {
+        "source": "it_act_2000_updated.txt",
+        "text": "out and programme analysis of computer resource in any form.] 3[43A. Compensation for failure to protect data.\u2013Where a body corporate, possessing, dea"
+      },
+      {
+        "source": "a2023-22.txt",
+        "text": "that the specified purpose is no longer being served, whichever is earlier; and (b) cause its Data Processor to erase any personal data that was made "
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "question": "Is a deal still enforceable if the offer and acceptance were exchanged only online?",
+    "type": "paraphrased",
+    "expected_source": "it_act_2000_updated.txt",
+    "evidence": "shall not be deemed to be unenforceable solely on the ground",
+    "top_3": [
+      {
+        "source": "BNS2023.txt",
+        "text": "or with both. Obstructing sale of property offered for sale by authority of public servant. 219. Whoever intentionally obstructs any sale of property "
+      },
+      {
+        "source": "it_act_2000_updated.txt",
+        "text": "electronic signature]; (d) control processes and procedures to ensure adequate integrity, security and confidentiality of electronic records or paymen"
+      },
+      {
+        "source": "BNS2023.txt",
+        "text": "a bill of exchange, intending that it may be believed that the bill was drawn by another person of the same name. A has committed forgery. (b) A write"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "question": "Which higher court can I approach if I disagree with the tribunal's ruling in a cyber matter?",
+    "type": "paraphrased",
+    "expected_source": "it_act_2000_updated.txt",
+    "evidence": "may file an appeal to the High Court within sixty days",
+    "top_3": [
+      {
+        "source": "it_act_2000_updated.txt",
+        "text": "all specify, by notification] the matters and places in relation to which the 2[Appellate Tribunal] may exercise jurisdiction. 6[49. [Composition of C"
+      },
+      {
+        "source": "it_act_2000_updated.txt",
+        "text": " manner and no act or proceeding before a\n\n1. Ins. by Act 10 of 2009, s. 23 (w.e.f. 27-10-2009). 2. Subs. by Act 7 of 2017, s. 169, for \u2015Cyber Appella"
+      },
+      {
+        "source": "it_act_2000_updated.txt",
+        "text": "rise one or more legal practitioners or any of its officers to present his or its case before the 1[Appellate Tribunal]. 60. Limitation.\u2013The provision"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "question": "What constitutes the offence of an affray?",
+    "type": "direct",
+    "expected_source": "BNS2023.txt",
+    "evidence": "by fighting in a public place, disturb the public peace",
+    "top_3": [
+      {
+        "source": "BNS2023.txt",
+        "text": "re said to commit an affray. (2) Whoever commits an affray, shall be punished with imprisonment of either description for a term which may extend to o"
+      },
+      {
+        "source": "BNS2023.txt",
+        "text": "n offence which is done by a child above seven years of age and under twelve years of age, who has not attained sufficient maturity of understanding t"
+      },
+      {
+        "source": "BNS2023.txt",
+        "text": "61, 262, 263, sub-sections\n\n(6) and (7) of section 308 and sub-section (2) of section 330, the word \u201coffence\u201d means a thing punishable under this Sanh"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "question": "What happens to a driver who kills someone through careless driving and flees without informing the authorities?",
+    "type": "paraphrased",
+    "expected_source": "BNS2023.txt",
+    "evidence": "escapes without reporting it to a police officer or a Magistrate",
+    "top_3": [
+      {
+        "source": "BNS2023.txt",
+        "text": "whose death he neither intends nor knows himself to be likely to cause, the culpable homicide committed by the offender is of the description of which"
+      },
+      {
+        "source": "BNS2023.txt",
+        "text": "xception 1.\u2014Culpable homicide is not murder if the offender, whilst deprived of the power of self-control by grave and sudden provocation, causes the "
+      },
+      {
+        "source": "BNS2023.txt",
+        "text": "knew it to be likely that the communication might cause the patient\u2019s death. Act to which a person is compelled by threats. 32. Except murder, and off"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "question": "Is a person guilty of a crime if someone drugged them secretly and they did not know what they were doing?",
+    "type": "paraphrased",
+    "expected_source": "BNS2023.txt",
+    "evidence": "by reason of intoxication, incapable of knowing the nature of the act",
+    "top_3": [
+      {
+        "source": "BNS2023.txt",
+        "text": "Offence requiring a particular intent or knowledge committed by one who is intoxicated.\n\n24. In cases where an act done is not an offence unless done "
+      },
+      {
+        "source": "BNS2023.txt",
+        "text": "eglect of duty or misconduct, knowing such information to be false, and knowing it to be likely that the information will cause the Magistrate to dism"
+      },
+      {
+        "source": "BNS2023.txt",
+        "text": " knowing the same to be false in any material point, shall be punished in the same manner as if he gave false evidence. Explanation.\u2014A declaration whi"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "question": "Am I allowed to criticise government policies without being charged with endangering the country's unity?",
+    "type": "paraphrased",
+    "expected_source": "BNS2023.txt",
+    "evidence": "Comments expressing disapprobation of the measures, or administrative or other action",
+    "top_3": [
+      {
+        "source": "BNS2023.txt",
+        "text": " good faith, and for the public good, A is within the exception. Exception 10.\u2014 It is not defamation to convey a caution, in good faith, to one person"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": " systems attempted to codify certain rights and obligations of the citizens in the Constitutions of countries. Freedoms of association, expression and"
+      },
+      {
+        "source": "BNS2023.txt",
+        "text": "le B\u2019s watch. This is defamation, unless it falls within one of the exceptions. Exception 1. \u2014It is not defamation to impute anything which is true co"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "question": "Against which officer did the CIC recommend disciplinary action by extending the meaning of Section 20(2)?",
+    "type": "direct",
+    "expected_source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+    "evidence": "CIC recommended disciplinary action against an Appellate Officer by",
+    "top_3": [
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "inary action against an Appellate Officer by extending the meaning of Section 20(2) of the RTI Act. The Commission held that though an appellate autho"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": ") of the Act. The CIC in this case also issued a show cause notice to the State Public Information Officer (SPIO) as to why the penalties prescribed u"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "CPB/2006, dated 27/12/2006), the appellant had applied for documents relating to the departmental enquiry launched against him in a corruption case. J"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "question": "What did the CIC hold about the time between asking for further fees and their payment?",
+    "type": "direct",
+    "expected_source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+    "evidence": "between asking for the additional/further fees by the PIO and its final payment",
+    "top_3": [
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": " the maximum time limit, as the public authority could not ascertain the information which was asked by the applicant. Judgment: The CIC held that sin"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "te Public Information Officer, as the case may be, on receipt of a request under Section 6 shall, as expeditiously as possible, and in any case within"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": " or State Public Information Officer, as the case may be, on receipt of a request under Section 6 shall, as expeditiously as possible, and in any case"
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "question": "In the slum clearance complaint, what did the commission decide about charging the woman after the office answered late?",
+    "type": "paraphrased",
+    "expected_source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+    "evidence": "appellant should be provided information without costs as per the stipulation",
+    "top_3": [
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "t misbehaved with her and did not provide her with the required information. Judgment: The Commission in its order held that misbehavior with the appl"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": " which the employees of a public authority are engaged, e.g., preparation of the departmental budget, which could not be postponed, then in such cases"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": " evaluated answer sheet in respect of the departmental examination she had appeared for promotion. Judgment: The Commission held that access to answer"
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "question": "How can someone who cannot read or write file a request for government records?",
+    "type": "paraphrased",
+    "expected_source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+    "evidence": "Oral requests shall be reduced in writing with the assistance of the PIO",
+    "top_3": [
+      {
+        "source": "a2023-22.txt",
+        "text": "ty of being heard to that Data Fiduciary, on being satisfied that it is necessary or expedient so to do, in the interests of the general public, for r"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "peal No.CIC/OK/A/2006/00154, dated 29/1/2007), the appellant had sought some information from the public authority, which related to file notings of t"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "er person or body including another public authority. The records supplied by a third party but held by a public authority are included within the def"
+      }
+    ]
+  },
+  {
+    "id": 49,
+    "question": "Can another company or person simply veto the release of records that concern them?",
+    "type": "paraphrased",
+    "expected_source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+    "evidence": "does not give a third party an automatic right",
+    "top_3": [
+      {
+        "source": "it_act_2000_updated.txt",
+        "text": "the case may be, are expressed in electronic form or by means of an electronic records, such contract shall not be deemed to be unenforceable solely o"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "ently. Provisions involved: Section 10(1) - Where a request for access to information is rejected on the ground that it is in relation to information "
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "ed [Section 10(1)] 37-38 IX Third Party Information Disclosure (Section 11 of the RTI Act 2005) 39-40 1 Third Party has no absolute right to refuse in"
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "question": "Can very old government records be released even if they would normally be exempt?",
+    "type": "paraphrased",
+    "expected_source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+    "evidence": "relates to a period 20 years prior to the date of application",
+    "top_3": [
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": " the public authority, informed the appellant that the information asked for all the years can be given to the applicant, except for the year 1992, as"
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "ently. Provisions involved: Section 10(1) - Where a request for access to information is rejected on the ground that it is in relation to information "
+      },
+      {
+        "source": "PRIA-AnalysisOf-CIC-Judgements.txt",
+        "text": "rmation as according to their departmental rules for preservation of records, the maximum period for preservation of records was only 10 years. The CI"
+      }
+    ]
+  }
+]
